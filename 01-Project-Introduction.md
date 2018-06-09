@@ -1,4 +1,4 @@
-This project implements a fully-connected deep learning network to solve high-dimensional non-convex cost function.
+**This project implements a fully-connected deep learning network to solve high-dimensional non-convex cost function.**
 
 ## Current Progress:
 
