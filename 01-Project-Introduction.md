@@ -1,16 +1,14 @@
 This project implements a fully-connected deep learning network to solve high-dimensional non-convex cost function.
 Its's basic idea to use random input and gradient descent to solve the high-dimensional non-convex cost function. 
 
-Current Progress:
+## Current Progress:
+
 1  Supported Layer:
    
-   Input Layer
-   
-   Fully-connected Layer
-   
-   ReLU Layer
-    
-   Loss Layer
+* Input Layer
+* Fully-connected Layer
+* ReLU Layer
+* Loss Layer
    
 2  Support Gaussian and Xavier Initialization;
 
