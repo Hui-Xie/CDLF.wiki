@@ -21,7 +21,10 @@ At output dimension is bigger than 30, there are diverge problem. I will add nor
 
 ## Usage Example:
 
-E:\CProject\RL_NonConvex\cmake-build-release\RL_NonConvex.exe 4,5,5,6,10,20
+Below network is to solve \sum_(i=0)^(i=19) (X_i - i)^2
+
+RL_NonConvex.exe 4,5,5,6,10,20
+
 Iteration: 0  Output Result: ( -0.0787828 1.49809 0.282802 -0.903453 -0.492193 -0.00189888 -0.400292 0.529952 3.13968 0.
 924992 0.375846 0.111347 0.281139 1.3039 -0.526 -0.521283 0.571021 -0.169031 0.0878624 0.338225 )
   Loss: 2374.46
