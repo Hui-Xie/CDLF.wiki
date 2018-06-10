@@ -17,7 +17,7 @@
 
 ## Current Problems:
 
-At output dimension is bigger than 30, there are diverge problem. I will add normalization layer to solve this problem in next Saturday.
+At output dimension is bigger than 30, there are diverge problem. I will add normalization layer to solve this problem next Saturday.
 
 ## Usage Example:
 
