@@ -21,7 +21,9 @@ At output dimension is bigger than 30, there are diverge problem. I will add nor
 
 ## Usage Example:
 
-Below network is to solve ![](https://github.com/Hui-Xie/RL_NonConvex/blob/master/LossFunc.png)
+A network use a [4,5,5,6,10,20] (where number indicates layer width) deep learning network to solve a loss function below:
+ 
+![](https://github.com/Hui-Xie/RL_NonConvex/blob/master/LossFunc.png)
 
 RL_NonConvex.exe 4,5,5,6,10,20
 
