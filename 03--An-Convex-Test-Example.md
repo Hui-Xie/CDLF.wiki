@@ -1,5 +1,3 @@
-## Usage Example:
-
 A network use a [4,5,5,6,10,20] (where number indicates layer width, total 6 layers) deep learning network to solve a loss function below. Program iterates 336 time, gets a loss = 0.02. I current choose a convex function as example, because I can easily know its groundtruth. Later, I will use non-convex test function.
  
 ![](https://github.com/Hui-Xie/RL_NonConvex/blob/master/LossFunc.png)
