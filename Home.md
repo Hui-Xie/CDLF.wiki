@@ -1,1 +1,1 @@
-Welcome to the RL_NonConvex wiki!
+Welcome to the Reinforcement Learning Non-Convex wiki!
