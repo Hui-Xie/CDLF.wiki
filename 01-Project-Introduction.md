@@ -13,15 +13,15 @@
 
 3  Support any width, any number of above supported layers;
 
-4  Support any user-defined high-dimensional Loss function. User only needs to change its Forward loss function and backward gradient function in the Loss layer for user's specific function.
+4  Support any user-defined high-dimensional Loss function. User only needs to change its forward loss function and backward gradient function in the Loss layer for user's specific function.
 
 ## Current Problems:
 
-At output dimension is bigger than 30, there are diverge problem. I will add normalization layer to solve this problem in next week.
+At output dimension is bigger than 30, there are diverge problem. I will add normalization layer to solve this problem in next Saturday.
 
 ## Usage Example:
 
-A network use a [4,5,5,6,10,20] (where number indicates layer width) deep learning network to solve a loss function below. Program iterates 336 time, gets a loss = 0.02.
+A network use a [4,5,5,6,10,20] (where number indicates layer width, total 6 layers) deep learning network to solve a loss function below. Program iterates 336 time, gets a loss = 0.02.
  
 ![](https://github.com/Hui-Xie/RL_NonConvex/blob/master/LossFunc.png)
 
