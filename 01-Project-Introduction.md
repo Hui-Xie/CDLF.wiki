@@ -21,7 +21,7 @@ At output dimension is bigger than 30, there are diverge problem. I will add nor
 
 ## Usage Example:
 
-Below network is to solve \sum_(i=0)^(i=19) (X_i - i)^2
+Below network is to solve ![](https://github.com/Hui-Xie/RL_NonConvex/blob/master/LossFunc.png)
 
 RL_NonConvex.exe 4,5,5,6,10,20
 
