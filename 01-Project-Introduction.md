@@ -1,4 +1,4 @@
-**This project implements a fully-connected deep learning network to solve high-dimensional non-convex cost function. All code is written in C++, and it does not use any popular deep learning framework in order to for our future expansion.**
+**This project implements a fully-connected deep learning network to solve high-dimensional non-convex cost function. All code is written in C++, and it does not use any popular deep learning framework in order to for our future expansion and special customization.**
 
 ## Current Progress:
 
