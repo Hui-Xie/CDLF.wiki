@@ -8,6 +8,7 @@
 * Fully-connected Layer
 * ReLU Layer
 * Loss Layer
+* Normalization Layer
    
 2  Support Gaussian and Xavier Initialization;
 
@@ -17,4 +18,5 @@
 
 ## Current Problems:
 
-At output dimension is bigger than 30, there are diverge problem. I will add normalization layer to solve this problem next Saturday.
+Null.
+
