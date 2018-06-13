@@ -16,7 +16,8 @@
 
 4  Support any user-defined high-dimensional Loss function. User only needs to change its forward loss function and backward gradient function in the Loss layer for user's specific function.
 
-## Current Problems:
+## A Simple test
 
-Null.
+For a [4,5,5,6,10,20,30,100,1000] 9-layer fully-connected network(FC-ReLU-Norm), this network will get the correct solution in 5 min for a 1000-dimensional convex function Loss(X) = \sum_{i=0}^{999} (x_i - i)^2
+
 
