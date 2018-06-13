@@ -277,6 +277,7 @@ Iteration: 66  Output Result: ( 0.000285618 0.997109 1.99476 2.99225 3.98936 4.9
 
 For this specific Loss function, Ground Truth is: ( 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19
  )
+
 ====================End of This Program===================
 
 
