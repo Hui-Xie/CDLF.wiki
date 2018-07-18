@@ -4,6 +4,7 @@ A nonconvex function: f(x,y) = 3ysin(x)+5xcos(y)+0.5xy+x^2-y^2;
 
 E:\CProject\RL_NonConvex\cmake-build-release\RL_NonConvex.exe 20,20,20,10,10,5,2,2
 Notes: Make sure that final layer only 2 neurons.
+
 Iteration: 0  Output Result: ( -0.123345 0.474954 )
   Loss: -0.963424
 
