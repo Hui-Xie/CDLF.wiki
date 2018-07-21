@@ -1,20 +1,21 @@
-**This project implements a fully-connected deep learning network to solve high-dimensional non-convex cost function. All code is written in C++, and it does not use any popular deep learning framework in order to for our future expansion and special customization.**
+**This project is a pure C++ deep learning framework. C++ has very good pointer and classes structure to represent layers in the deep learning network. The rich expressional capability and hardware-level running efficiency of C++ make it a very good candidate for a deep learning framework implementation, especially in high-end medical image application, and some time-critical application. **
 
 ## Current Progress:
 
-1  Supported Layer:
+1  Supported Layers:
    
 * Input Layer
 * Fully-connected Layer
 * ReLU Layer
 * Loss Layer
 * Normalization Layer
+* 2D/3D/4D Convolution Layer
+* Bias Layer
+
    
 2  Support Gaussian and Xavier Initialization;
 
-3  Support any width, any number of above supported layers;
-
-4  Support any user-defined high-dimensional Loss function. User only needs to change its forward loss function and backward gradient function in the Loss layer for user's specific function.
+3  Support any user-defined high-dimensional Loss function. User only needs to change its forward loss function and backward gradient function in the Loss layer for user's specific function.
 
 ## A Simple test
 
