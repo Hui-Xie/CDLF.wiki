@@ -1,4 +1,4 @@
-** This project is a pure C++ deep learning framework. C++ has very good pointers and classes structure to represent layers in the deep learning network. The rich expressional capability and hardware-level running efficiency of C++ make it a very good candidate for a deep learning framework implementation, especially in high-end medical image application, and some time-critical applications **
+# This project is a pure C++ deep learning framework. C++ has very good pointers and classes structure to represent layers in the deep learning network. The rich expressional capability and hardware-level running efficiency of C++ make it a very good candidate for a deep learning framework implementation, especially in high-end medical image application, and some time-critical applications.
 
 ## Current Progress:
 
