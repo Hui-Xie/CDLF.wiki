@@ -7,13 +7,18 @@
 * Input Layer
 * Fully-connected Layer
 * ReLU Layer
+* Sigmoid Layer
 * Loss Layer
 * Normalization Layer
 * 2D/3D/4D Convolution Layer
 * Bias Layer
+* Identity Layer (Residual Edge)
+* Sum Layer: implement Y = \sum X_i
+* Branch Layer: implement  Y_i = X. SumLayer and BranchLayer can support DAG network topo.
 
-   
-2  Support Gaussian and Xavier Initialization;
+2  Supported features:
+*  Support Gaussian and Xavier hidden parameter Initialization;
+*  Support batchsize training;
 
 3  Support any user-defined high-dimensional Loss function. User only needs to change its forward loss function and backward gradient function in the Loss layer for user's specific function.
 
