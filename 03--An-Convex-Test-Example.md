@@ -2,7 +2,7 @@ A network uses a [4,5,5,6,10,20] (where number indicates layer width, total 6 la
 
 Network architecture is FC-ReLU-Norm, and final layer has just FC.
  
-![](https://github.com/Hui-Xie/RL_NonConvex/blob/master/LossFunc.png)
+![](https://github.com/Hui-Xie/RL_NonConvex/blob/master/examples/convex/LossFunc.png)
 
 RL_NonConvex.exe 4,5,5,6,10,20
 
