@@ -39,6 +39,7 @@ Layer_18: ReLU6: OutputSize = {10\*1};
 Layer_19: Softmax1: OutputSize = {10\*1};
 
 Layer_20: CrossEntropy: OutputSize = {};
+
 =========== End of Network Architecture ==============
-%%%%%%%%%%%%%%%%%%   Start Epoch: 0   %%%%%%%%%%%%%%%%%%
+
 
