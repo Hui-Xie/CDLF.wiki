@@ -1,54 +1,43 @@
-* C:\temp_debug\examples\mnist\MnistTest.exe
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0 14145145117  6  0  0  0  0  0  0  0  0  0 54145145 93  2  0  0  0  0
-*   0  0  0  0  0 42252252252 60  0  0  0  0  0  0  0  0  0193252252252 11  0  0  0  0
-*   0  0  0  0  0145252252252 60  0  0  0  0  0  0  0  0 12204252252252115  0  0  0  0
-*   0  0  0  0  9222252252238 46  0  0  0  0  0  0  0  0 61252252252252136  0  0  0  0
-*   0  0  0  0105252252252192  0  0  0  0  0  0  0  0  0 61252252252252 11  0  0  0  0
-*   0  0  0  0132252252252212 85 16  0  0  0  0  0  0 17182252252252216  8  0  0  0  0
-*   0  0  0  0179252252252252252224171 97 97 98 97 97184252252252252143  0  0  0  0  0
-*   0  0  0  0143252252252252252252252252252253252252252252252252252 92  0  0  0  0  0
-*   0  0  0  0132252252252252252252252252252253252252252252252252206 12  0  0  0  0  0
-*   0  0  0  0  6121196160149241241241241247255253253253253253253156  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0 52109108108193252252252155  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 49252252252155  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0 72252252252155  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0169252252252155  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0169252252252155  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0169252252252155  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0123252252220 39  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  5 81 23 16  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-*   0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
-* Image is 4
+Network Architecture: 
 
-* Network Architecture: 
-* Layer_1: InputLayer: OutputSize = {28*28}; 
-* Layer_2: Conv1: OutputSize = {5*26*26}; FilterSize = {3*3}; NumOfFilter = 5; 
-* Layer_3: ReLU1: OutputSize = {5*26*26}; 
-* Layer_4: Norm1: OutputSize = {5*26*26}; 
-* Layer_5: Conv2: OutputSize = {5*24*24}; FilterSize = {5*3*3}; NumOfFilter = 5; 
-* Layer_6: ReLU2: OutputSize = {5*24*24}; 
-* Layer_7: Norm2: OutputSize = {5*24*24}; 
-* Layer_8: Conv3: OutputSize = {7*3*22*22}; FilterSize = {3*3*3}; NumOfFilter = 7; 
-* Layer_9: ReLU3: OutputSize = {7*3*22*22}; 
-* Layer_10: Norm3: OutputSize = {7*3*22*22}; 
-* Layer_11: Conv4: OutputSize = {20*20}; FilterSize = {7*3*3*3}; NumOfFilter = 1; 
-* Layer_12: ReLU4: OutputSize = {20*20}; 
-* Layer_13: Norm4: OutputSize = {20*20}; 
-* Layer_14: Vector1: OutputSize = {400*1}; 
-* Layer_15: FC1: OutputSize = {100*1}; 
-* Layer_16: ReLU5: OutputSize = {100*1}; 
-* Layer_17: FC2: OutputSize = {10*1}; 
-* Layer_18: ReLU6: OutputSize = {10*1}; 
-* Layer_19: Softmax1: OutputSize = {10*1}; 
-* Layer_20: CrossEntropy: OutputSize = {}; 
-* =========== End of Network Architecture ==============
-* %%%%%%%%%%%%%%%%%%   Start Epoch: 0   %%%%%%%%%%%%%%%%%%
+Layer_1: InputLayer: OutputSize = {28*28}; 
+
+Layer_2: Conv1: OutputSize = {5*26*26}; FilterSize = {3*3}; NumOfFilter = 5; 
+
+Layer_3: ReLU1: OutputSize = {5*26*26}; 
+
+Layer_4: Norm1: OutputSize = {5*26*26}; 
+
+Layer_5: Conv2: OutputSize = {5*24*24}; FilterSize = {5*3*3}; NumOfFilter = 5; 
+
+Layer_6: ReLU2: OutputSize = {5*24*24}; 
+
+Layer_7: Norm2: OutputSize = {5*24*24}; 
+
+Layer_8: Conv3: OutputSize = {7*3*22*22}; FilterSize = {3*3*3}; NumOfFilter = 7; 
+
+Layer_9: ReLU3: OutputSize = {7*3*22*22}; 
+
+Layer_10: Norm3: OutputSize = {7*3*22*22}; 
+
+Layer_11: Conv4: OutputSize = {20*20}; FilterSize = {7*3*3*3}; NumOfFilter = 1; 
+
+Layer_12: ReLU4: OutputSize = {20*20}; 
+
+Layer_13: Norm4: OutputSize = {20*20}; 
+
+Layer_14: Vector1: OutputSize = {400*1}; 
+
+Layer_15: FC1: OutputSize = {100*1}; 
+
+Layer_16: ReLU5: OutputSize = {100*1}; 
+
+Layer_17: FC2: OutputSize = {10*1}; 
+
+Layer_18: ReLU6: OutputSize = {10*1}; 
+
+Layer_19: Softmax1: OutputSize = {10*1}; 
+
+Layer_20: CrossEntropy: OutputSize = {}; 
+=========== End of Network Architecture ==============
+%%%%%%%%%%%%%%%%%%   Start Epoch: 0   %%%%%%%%%%%%%%%%%%
