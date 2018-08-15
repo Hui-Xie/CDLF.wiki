@@ -8,7 +8,7 @@ Certainly, we used a 23-layers network to solve a {0,1} binary classification, w
 
 =============== Network Architecture ================
 
-Layer_1 (InputLayer) : InputLayer: OutputSize = {28*28};
+Layer_1 (InputLayer) : InputLayer: OutputSize = {28\*28};
 
 Layer_2 (ConvolutionLayer) : Conv1: OutputSize = {5*26*26}; FilterSize = {3*3}; NumOfFilter = 5;
 
