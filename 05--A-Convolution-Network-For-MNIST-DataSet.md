@@ -1,10 +1,12 @@
 We tailor a {0,1} subset from MNIST dataset for a quick result test.
 
-MNIST tain part dataset has total 12665 elements for {0, 1}; and MNIST test part dataset has total 2115 elements for {0,1}.
+MNIST tain sub-dataset has total 12665 images for {0, 1}; and MNIST test sub-dataset has total 2115 images for {0,1}.
 
-We run the below 23-layer convolutional network, just one epoch, we get an test accuracy of 0.999527 of 2115 test examples.  This network support 3D/4D convolution.
+We run the below 23-layer convolutional network.  After just one epoch in 1 hour running time, we get a test accuracy of 0.999527 from 2115 test examples. Namely, only one of 2115 test images has a prediction error. This network supports real 3D/4D convolution. The whole program used memory of 13MB, and 10% CPU. 
 
-Network Architecture:
+It shows that our CDLF framework is workable and correct.
+
+=============== Network Architecture ================:
 
 Layer_1 (InputLayer) : InputLayer: OutputSize = {28*28};
 
