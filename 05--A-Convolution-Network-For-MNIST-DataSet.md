@@ -53,6 +53,7 @@ Layer_22 (SoftMaxLayer) : Softmax1: OutputSize = {2*1};
 Layer_23 (CrossEntropyLoss) : CrossEntropy: OutputSize = {};
 
 =========== End of Network Architecture ==============
+
 Epoch_0:  accuracy = 0.999527
 
 
