@@ -1,12 +1,12 @@
-We tailor a {0,1} subset from MNIST dataset for a quick result test.
+We tailor a {0,1} subset from MNIST dataset for a quick functional test.
 
 MNIST tain sub-dataset has total 12665 images for {0, 1}; and MNIST test sub-dataset has total 2115 images for {0,1}.
 
-We run the below 23-layer convolutional network.  After just one epoch in 1 hour running time, we get a test accuracy of 0.999527 from 2115 test examples. Namely, only one of 2115 test images has a prediction error. This network supports real 3D/4D convolution. The whole program used memory of 13MB, and 10% CPU. 
+We run the below 23-layer convolutional network.  After just one epoch in 1 hour running time, we get a test accuracy of 0.999527 from 2115 test examples. Namely, only one of 2115 test images has a prediction error. This network supports real 3D/4D convolutions. The whole program used memory of 13MB, and 10% CPU. 
 
-It shows that our CDLF framework is workable and correct.
+Certainly, we used a 23-layers network to solve a {0,1} binary classification, which is just try our hand at this small binary classification problem. The real goal is to show that our CDLF framework is workable and correct.
 
-=============== Network Architecture ================:
+=============== Network Architecture ================
 
 Layer_1 (InputLayer) : InputLayer: OutputSize = {28*28};
 
