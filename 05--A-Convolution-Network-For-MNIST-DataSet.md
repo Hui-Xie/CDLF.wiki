@@ -22,11 +22,11 @@ Layer_6 (ReLU) : ReLU2: OutputSize = {5\*24\*24};
 
 Layer_7 (NormalizationLayer) : Norm2: OutputSize = {5\*24\*24};
 
-Layer_8 (ConvolutionLayer) : Conv3: OutputSize = {7*3*22*22}; FilterSize = {3*3*3}; NumOfFilter = 7;
+Layer_8 (ConvolutionLayer) : Conv3: OutputSize = {7\*3\*22\*22}; FilterSize = {3\*3\*3}; NumOfFilter = 7;
 
-Layer_9 (ReLU) : ReLU3: OutputSize = {7*3*22*22};
+Layer_9 (ReLU) : ReLU3: OutputSize = {7\*3\*22\*22};
 
-Layer_10 (NormalizationLayer) : Norm3: OutputSize = {7*3*22*22};
+Layer_10 (NormalizationLayer) : Norm3: OutputSize = {7\*3\*22\*22};
 
 Layer_11 (ConvolutionLayer) : Conv4: OutputSize = {20\*20}; FilterSize = {7\*3\*3\*3}; NumOfFilter = 1;
 
