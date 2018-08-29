@@ -28,4 +28,8 @@ The whole network uses Layer as its basic and core unit to manage computation. N
 *  Support DAG(Directed Acyclic Graph) Network
 *  Support real 3D/4D anisotropic convolution
 
-3  Support any user-defined high-dimensional Loss function. User only needs to change its forward loss function and backward gradient function in the Loss layer for user's specific function.
+3  Support external interfaces:
+*  ITK image read/write interface
+*  TIPL(Template Image Processing Library) image read/write interfaces
+
+4  Support any user-defined high-dimensional Loss function. User only needs to change its forward loss function and backward gradient function in the Loss layer for user's specific function.
