@@ -17,8 +17,8 @@ The whole network uses Layer as its basic and core unit to manage computation. N
 * 2D/3D/4D Convolution Layer
 * Bias Layer
 * Identity Layer (Residual Edge)
-* Sum Layer: implement Y = \sum X_i
-* Branch Layer: implement  Y_i = X. SumLayer and BranchLayer can support DAG network topo.
+* MergerLayer: implement Y = \sum X_i
+* Branch Layer: implement  Y_i = X. MergerLayer and BranchLayer can support DAG network topo.
 * Vectorization Layer
 * Cross Entropy Layer
 
